@@ -1,0 +1,334 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>My 5/3/1 Plan</title><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<style>
+:root{
+  --bg:#eef1f4; --surface:#ffffff; --ink:#15191f; --muted:#5b6573; --line:#d3d9e0;
+  --accent:#1f47c9; --accent-soft:#e3e9fb; --plus:#c2272d; --cardio:#0f7a6a; --cardio-soft:#dff2ee;
+  --p1:#1f47c9; --p2:#d9a400; --p3:#2f8a3e; --p4:#c2272d; --p5:#f4f6f8; --ps:#9aa3ae;
+  --display:"Barlow Condensed","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1318; --surface:#181e26; --ink:#e7ebf0; --muted:#97a2b0; --line:#2b3440;
+  --accent:#7d9bff; --accent-soft:#1d2741; --plus:#ff7a7f; --cardio:#4fd1bb; --cardio-soft:#123430; --p5:#cfd5dc; --ps:#6d7784; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1318; --surface:#181e26; --ink:#e7ebf0; --muted:#97a2b0; --line:#2b3440;
+  --accent:#7d9bff; --accent-soft:#1d2741; --plus:#ff7a7f; --cardio:#4fd1bb; --cardio-soft:#123430; --p5:#cfd5dc; --ps:#6d7784; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:40px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:.01em}
+h1{font-size:clamp(40px,7vw,64px);font-weight:800;line-height:.95;text-transform:uppercase}
+h2{font-size:28px;font-weight:700;text-transform:uppercase}
+h3{font-size:22px;font-weight:700;text-transform:uppercase}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lede{max-width:64ch;color:var(--muted);font-size:16px}
+header{display:grid;gap:14px}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--mono);font-size:12.5px;border:1px solid var(--line);background:var(--surface);padding:4px 10px;border-radius:999px}
+section{display:grid;gap:16px}
+.sec-head{display:grid;gap:6px}
+.sec-head p{color:var(--muted);max-width:70ch}
+.sec-row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
+.lifts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.lift{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:grid;gap:10px;align-content:start}
+.lift h3{font-size:20px}
+.row{display:flex;gap:8px;align-items:flex-end}
+.field{display:grid;gap:3px;flex:1;min-width:0}
+.field label{font-size:12px;color:var(--muted)}
+input[type=number]{width:100%;font:500 17px var(--mono);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 8px}
+input:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.x{font-family:var(--mono);color:var(--muted);padding-bottom:9px}
+.tm{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed var(--line);padding-top:8px;font-size:13px;color:var(--muted)}
+.tm b{font:600 20px var(--mono);color:var(--accent);font-variant-numeric:tabular-nums}
+.flag{font-size:12.5px;color:var(--plus)}
+.note{font-size:13px;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.stepper{display:flex;align-items:center;gap:10px;font-family:var(--mono)}
+.stepper button,.seg button{font:500 14px var(--mono);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 12px;cursor:pointer}
+.stepper button{width:36px;padding:7px 0}
+.stepper span{min-width:84px;text-align:center;font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.weeknote{font-size:13.5px;color:var(--muted);width:100%}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:grid;gap:16px;align-content:start;min-width:0}
+.day-top{display:grid;gap:8px}
+.day-top .t{display:flex;justify-content:space-between;align-items:baseline}
+.timeline{display:flex;height:8px;border-radius:4px;overflow:hidden;gap:2px}
+.timeline i{display:block;height:100%}
+.tl-legend{display:flex;flex-wrap:wrap;gap:4px 12px;font:12px var(--mono);color:var(--muted)}
+.block{display:grid;gap:6px}
+.block h4{margin:0;font:700 17px var(--display);text-transform:uppercase;letter-spacing:.03em;display:flex;justify-content:space-between;gap:8px}
+.block h4 small{font:400 12px var(--mono);color:var(--muted);text-transform:none;letter-spacing:0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td{padding:5px 0;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td.k{font-family:var(--mono);font-size:12px;color:var(--muted);width:58px}
+td.w{font:600 16px var(--mono);white-space:nowrap}
+td.r{font:500 14px var(--mono);text-align:right;white-space:nowrap}
+tr.top td.r{color:var(--plus);font-weight:600}
+tr.fsl td{color:var(--muted)}
+tr.fsl td.w{color:var(--ink)}
+.plates{display:flex;gap:2px;align-items:center;height:22px}
+.pl{display:inline-block;border-radius:2px;border:1px solid rgba(0,0,0,.18)}
+.bar{width:14px;height:4px;background:var(--ps);border-radius:2px;margin-right:1px}
+.acc{background:var(--accent-soft);border-radius:8px;padding:10px 12px;display:grid;gap:4px;font-size:13.5px}
+.acc b,.cardio b{font-family:var(--display);font-size:15px;text-transform:uppercase;letter-spacing:.03em}
+.cardio{background:var(--cardio-soft);border-radius:8px;padding:10px 12px;display:grid;gap:4px;font-size:13.5px}
+.cardio b{color:var(--cardio)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.rule{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:grid;gap:10px;align-content:start}
+.rule.vo2{border-color:var(--cardio)}
+.rule ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.big{font:600 26px var(--mono);color:var(--accent);font-variant-numeric:tabular-nums}
+.vo2 .big{color:var(--cardio)}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);font-family:var(--mono)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.sw{width:10px;height:14px;border-radius:2px;display:inline-block;border:1px solid rgba(0,0,0,.18)}
+.week7{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
+.wd{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:10px;padding:12px;display:grid;gap:6px;align-content:start;min-width:0}
+.wd .tag{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.wd h4{margin:0;font:700 18px var(--display);text-transform:uppercase;letter-spacing:.02em}
+.wd p{font-size:13px;color:var(--muted)}
+.wd .mins{font:600 13px var(--mono);color:var(--ink)}
+footer{font-size:12.5px;color:var(--muted);max-width:70ch}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style></head><body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Strength · fat loss · VO2max</div>
+    <h1>My 5/3/1 Plan</h1>
+    <p class="lede">Wendler's 5/3/1 for Beginners on three 60-minute lifting days, with zone 2 and HIIT on their own days to raise your VO2max and help fat loss. Each lifting day has two main barbell lifts and a superset. Change any number below and the whole page updates.</p>
+    <div class="facts">
+      <span class="chip">Bodyweight ~92 kg</span>
+      <span class="chip">VO2max 30 at start</span>
+      <span class="chip">Lift: Mon · Wed · Fri</span>
+      <span class="chip">Cardio: Tue · Thu · Sat</span>
+      <span class="chip">60 min per session</span>
+      <span class="chip">4-week cycles</span>
+    </div>
+  </header>
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Step 1</div>
+      <div class="sec-row">
+        <h2>Your numbers</h2>
+        <div class="seg" id="units" role="group" aria-label="Units">
+          <button type="button" id="u-lb" data-u="lb">lb</button>
+          <button type="button" id="u-kg" data-u="kg">kg</button>
+        </div>
+      </div>
+      <p>Each lift uses a recent set: weight × reps. The page estimates your one-rep max and starts you at 90% of it, your <b>training max (TM)</b>. Starting light is on purpose; it lets the plan run for months while you're losing weight.</p>
+    </div>
+    <div class="lifts" id="lifts"></div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Step 2</div>
+      <h2>This week</h2>
+    </div>
+    <div class="controls">
+      <div class="stepper" aria-label="Cycle">
+        <button id="cyc-dn" type="button" aria-label="Previous cycle">−</button>
+        <span id="cyc-label">Cycle 1</span>
+        <button id="cyc-up" type="button" aria-label="Next cycle">+</button>
+      </div>
+      <div class="seg" id="weeks" role="group" aria-label="Week"></div>
+      <p class="weeknote" id="weeknote"></p>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="days" id="days"></div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Step 3</div>
+      <h2>Your whole week</h2>
+      <p>Cardio now has its own days, so lifting days are for lifting. Zone 2 is easy and builds your aerobic base; the Saturday HIIT pushes VO2max up. Sunday is rest, with a walk if you like.</p>
+    </div>
+    <div class="week7" id="week7"></div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div class="eyebrow">Step 4</div>
+      <h2>Rules that make it work</h2>
+    </div>
+    <div class="rules">
+      <div class="rule vo2">
+        <h3>Raising VO2max</h3>
+        <div><span class="big">30 → 33–36</span><br><span class="note">a realistic goal for the first 3–4 months, measured on the same watch</span></div>
+        <ul>
+          <li><b>Saturday HIIT (4×4)</b> does the most for VO2max: 4 minutes hard, where you can only say a few words (about 8–9 out of 10 effort, 85–95% of max heart rate), then 3 minutes easy, four times. A bike or rower is easiest on your legs. Sunday rest gives you a full recovery before Monday's squats.</li>
+          <li><b>Tuesday and Thursday zone 2:</b> 40 minutes at a pace where you can still talk in full sentences (roughly 60–70% of max heart rate). If you're unsure, go slower.</li>
+          <li>Walking 8,000–10,000 steps every day helps both VO2max and fat loss.</li>
+          <li>Progress: add 5 minutes to each zone 2 session every cycle, up to 60. When all four intervals feel controlled, add speed or resistance. On deload weeks, swap HIIT for zone 2.</li>
+        </ul>
+      </div>
+      <div class="rule">
+        <h3>The + set</h3>
+        <p>The last main set (in red) is "as many reps as you can". While you're eating in a deficit, stop with 1–2 good reps left. Write down the reps; beating them next cycle is how you know you're getting stronger.</p>
+        <ul>
+          <li>Hit at least 5, 3 or 1 reps: add to the TM for the next cycle (bench and press +5 lb, squat and deadlift +10 lb). The + button above does this.</li>
+          <li>Miss the minimum: drop that lift's TM by 10% and build back up.</li>
+        </ul>
+      </div>
+      <div class="rule">
+        <h3>Fitting it in 60 minutes</h3>
+        <ul>
+          <li>With cardio on its own days, the extra sets are back to the standard 5×5.</li>
+          <li>Rest 2–3 minutes on main sets, 90 s on the 5×5 and 60–90 s on supersets.</li>
+          <li>Wednesday: do your rows between overhead press sets to save time.</li>
+          <li>Short on time? Keep the main sets, cut the 5×5 to 3×5, and shorten the superset.</li>
+          <li>Never do HIIT the day before a lifting day you care about; that's why it sits on Saturday.</li>
+        </ul>
+      </div>
+      <div class="rule">
+        <h3>Food</h3>
+        <div><span class="big" id="protein">150–185 g</span><br><span class="note">protein a day, about 1.6–2.0 g per kg of bodyweight</span></div>
+        <ul>
+          <li>Eat roughly 300–500 kcal below maintenance and aim to lose about 0.5–0.9 kg (1–2 lb) a week.</li>
+          <li>Weigh in a few mornings a week and watch the weekly average.</li>
+          <li>If lifts stall two cycles in a row and you feel flat, eat a little more.</li>
+        </ul>
+        <div class="field" style="max-width:180px">
+          <label for="bw">Current bodyweight (kg)</label>
+          <input type="number" id="bw" min="40" max="250" step="0.5" value="92">
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>Warm up with 5 minutes of easy cardio and your hip and mobility drills before the first lift. Weights are rounded to the nearest 5 lb (or 2.5 kg). If anything hurts in a sharp or joint-specific way, stop that lift and check with a physiotherapist or doctor. If you have a heart condition or high blood pressure, ask your doctor before starting hard intervals.</footer>
+</div>
+<script>
+(function(){
+  const UNITS={
+    lb:{bar:45,step:5,plates:[45,35,25,10,5,2.5],inc:{upper:5,lower:10}},
+    kg:{bar:20,step:2.5,plates:[25,20,15,10,5,2.5,1.25],inc:{upper:2.5,lower:5}}
+  };
+  const LB=2.20462;
+  const LIFTS=[
+    {id:"squat",name:"Squat",type:"lower",start:{w:110,r:8}},
+    {id:"bench",name:"Bench press",type:"upper",start:{w:95,r:6}},
+    {id:"dead",name:"Deadlift",type:"lower",start:{w:121,r:8}},
+    {id:"ohp",name:"Overhead press",type:"upper",start:{w:60,r:8},flag:"From two 30 lb dumbbells. A barbell press is usually close; adjust after week 1 if it feels off."}
+  ];
+  const WEEKS=[
+    {label:"Week 1 · 5s",sets:[[.65,"5"],[.75,"5"],[.85,"5+"]],fsl:.65,note:"Three sets of 5, last set as many as you can. Then 5×5 at the first-set weight."},
+    {label:"Week 2 · 3s",sets:[[.70,"3"],[.80,"3"],[.90,"3+"]],fsl:.70,note:"Three sets of 3, last set as many as you can. Then 5×5 at the first-set weight."},
+    {label:"Week 3 · 5/3/1",sets:[[.75,"5"],[.85,"3"],[.95,"1+"]],fsl:.75,note:"The heavy week: 5, then 3, then 1+. Then 5×5 at the first-set weight."},
+    {label:"Week 4 · Deload",sets:[[.40,"5"],[.50,"5"],[.60,"5"]],fsl:null,deload:true,note:"Easy week to recover. Three light sets of 5, lighter superset, and zone 2 instead of HIIT on Saturday."}
+  ];
+  const DAYS=[
+    {name:"Monday",lifts:["squat","bench"],
+     acc:"Lat pulldown 3×10 + walking lunges 3×10 per leg, then plank 3×45 s + hanging knee raises 3×10",
+     plan:[["Warm-up",5,"--ps"],["Squat",20,"--accent"],["Bench",20,"--accent"],["Superset",15,"--p2"]]},
+    {name:"Wednesday",lifts:["dead","ohp"],
+     acc:"Seated row 3×10 at about 70 lb between press sets, then goblet side lunge 3×8 per side + side plank 3×30 s",
+     plan:[["Warm-up",5,"--ps"],["Deadlift",18,"--accent"],["Press + rows",22,"--accent"],["Superset",12,"--p2"]]},
+    {name:"Friday",lifts:["bench","squat"],
+     acc:"Seated row 3×10 + hamstring curl 3×10, then DB shoulder press 3×12 + side plank 3×30 s per side",
+     plan:[["Warm-up",5,"--ps"],["Bench",20,"--accent"],["Squat",20,"--accent"],["Superset",15,"--p2"]]}
+  ];
+  const WEEK7=[
+    {d:"Mon",k:"lift",t:"Squat + bench",m:"60 min",p:"5/3/1 sets, 5×5, superset."},
+    {d:"Tue",k:"z2",t:"Zone 2",m:"40 min",p:"Incline walk, bike or elliptical at a pace where you can talk in full sentences."},
+    {d:"Wed",k:"lift",t:"Deadlift + press",m:"60 min",p:"5/3/1 sets, 5×5, rows between press sets."},
+    {d:"Thu",k:"z2",t:"Zone 2",m:"40 min",p:"Same easy pace. A brisk outdoor walk counts."},
+    {d:"Fri",k:"lift",t:"Bench + squat",m:"60 min",p:"5/3/1 sets, 5×5, superset."},
+    {d:"Sat",k:"hiit",t:"HIIT 4×4",m:"~40 min",p:"8 min easy warm-up, then 4 × (4 min hard / 3 min easy), 5 min cool-down. Bike or rower.",dl:{k:"z2",t:"Zone 2",m:"40 min",p:"Deload week: easy pace instead of intervals."}},
+    {d:"Sun",k:"rest",t:"Rest",m:"—",p:"Recover. An easy walk is fine."}
+  ];
+  const KC={lift:["--accent","Strength"],z2:["--cardio","Zone 2"],hiit:["--plus","HIIT"],rest:["--ps","Rest"]};
+  const KEY="my531-v3";
+  let st={unit:"lb",inputs:{},cycle:1,week:0,bw:92};
+  LIFTS.forEach(l=>st.inputs[l.id]={w:l.start.w,r:l.start.r});
+  try{
+    let s=JSON.parse(localStorage.getItem(KEY)||"null");
+    if(!s){s=JSON.parse(localStorage.getItem("my531-v2")||"null");if(s&&s.inputs){s.inputs.dead=s.unit==="kg"?{w:55,r:8}:{w:121,r:8};}}
+    if(s&&s.inputs&&s.unit)st=Object.assign(st,s);
+  }catch(e){}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+  const U=()=>UNITS[st.unit];
+  const rnd=x=>Math.round(x/U().step)*U().step;
+  const fmt=x=>(Math.round(x*100)/100).toString();
+  function baseTM(id){const i=st.inputs[id];const w=+i.w||0,r=Math.max(1,Math.min(12,+i.r||1));return (r===1?w:w*(1+r/30))*0.9;}
+  function tm(id){const l=LIFTS.find(x=>x.id===id);return baseTM(id)+(st.cycle-1)*U().inc[l.type];}
+  const wt=x=>Math.max(U().bar,rnd(x));
+  const COLS=["--p1","--p2","--p3","--p4","--p5","--ps","--ps"];
+  function plates(w){
+    const u=U();
+    if(w<=u.bar)return '<span class="note">empty bar</span>';
+    let side=(w-u.bar)/2,out='<span class="bar"></span>';
+    u.plates.forEach((p,i)=>{const h=Math.max(8,22-i*3);while(side>=p-1e-9){side-=p;out+=`<span class="pl" title="${p} ${st.unit}" style="background:var(${COLS[i]});width:${i<4?7:5}px;height:${h}px"></span>`;}});
+    return out;
+  }
+  const liftsEl=document.getElementById("lifts");
+  function buildInputs(){
+    liftsEl.innerHTML=LIFTS.map(l=>`
+      <div class="lift">
+        <h3>${l.name}</h3>
+        <div class="row">
+          <div class="field"><label for="${l.id}-w">Weight (${st.unit})</label><input type="number" id="${l.id}-w" min="0" step="${U().step}" value="${st.inputs[l.id].w}"></div>
+          <span class="x">×</span>
+          <div class="field" style="max-width:80px"><label for="${l.id}-r">Reps</label><input type="number" id="${l.id}-r" min="1" max="12" step="1" value="${st.inputs[l.id].r}"></div>
+        </div>
+        <div class="tm"><span>Training max, cycle <span class="cyc">1</span></span><b id="${l.id}-tm">–</b></div>
+        ${l.flag?`<p class="flag">${l.flag}</p>`:""}
+      </div>`).join("");
+    LIFTS.forEach(l=>["w","r"].forEach(k=>{
+      document.getElementById(`${l.id}-${k}`).addEventListener("input",e=>{st.inputs[l.id][k]=e.target.value;save();render();});
+    }));
+  }
+  document.getElementById("units").addEventListener("click",e=>{
+    const b=e.target.closest("button");if(!b||b.dataset.u===st.unit)return;
+    const to=b.dataset.u,f=to==="kg"?1/LB:LB,step=UNITS[to].step;
+    LIFTS.forEach(l=>{const w=+st.inputs[l.id].w||0;st.inputs[l.id].w=Math.round(w*f/step)*step;});
+    st.unit=to;save();buildInputs();render();
+  });
+  const wk=document.getElementById("weeks");
+  wk.innerHTML=WEEKS.map((w,i)=>`<button type="button" id="wk-${i}" data-i="${i}">${w.label}</button>`).join("");
+  wk.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;st.week=+b.dataset.i;save();render();});
+  document.getElementById("cyc-up").onclick=()=>{st.cycle=Math.min(24,st.cycle+1);save();render();};
+  document.getElementById("cyc-dn").onclick=()=>{st.cycle=Math.max(1,st.cycle-1);save();render();};
+  const bw=document.getElementById("bw");bw.value=st.bw;
+  bw.addEventListener("input",()=>{st.bw=+bw.value||92;save();render();});
+  function liftBlock(id,W){
+    const l=LIFTS.find(x=>x.id===id),T=tm(id);
+    let rows=W.fsl===null?[]:[[.4,"5","warm-up"],[.5,"5","warm-up"],[.6,"3","warm-up"]].map(([p,r,k])=>{const w=wt(T*p);return `<tr><td class="k">${k}</td><td class="w">${fmt(w)}</td><td><div class="plates">${plates(w)}</div></td><td class="r">× ${r}</td></tr>`;});
+    W.sets.forEach(([p,r],i)=>{
+      const w=wt(T*p),top=i===2&&r.includes("+");
+      rows.push(`<tr class="${top?"top":""}"><td class="k">${Math.round(p*100)}%</td><td class="w">${fmt(w)}</td><td><div class="plates">${plates(w)}</div></td><td class="r">× ${r}</td></tr>`);
+    });
+    if(W.fsl!==null){const w=wt(T*W.fsl);rows.push(`<tr class="fsl"><td class="k">5 sets</td><td class="w">${fmt(w)}</td><td><div class="plates">${plates(w)}</div></td><td class="r">5 × 5</td></tr>`);}
+    return `<div class="block"><h4>${l.name}<small>TM ${fmt(rnd(T))} ${st.unit}</small></h4><table><tbody>${rows.join("")}</tbody></table></div>`;
+  }
+  function render(){
+    const W=WEEKS[st.week],u=U();
+    ["lb","kg"].forEach(x=>document.getElementById("u-"+x).setAttribute("aria-pressed",x===st.unit));
+    document.getElementById("cyc-label").textContent="Cycle "+st.cycle;
+    document.querySelectorAll(".cyc").forEach(e=>e.textContent=st.cycle);
+    WEEKS.forEach((_,i)=>document.getElementById("wk-"+i).setAttribute("aria-pressed",i===st.week));
+    document.getElementById("weeknote").textContent=W.note;
+    LIFTS.forEach(l=>document.getElementById(l.id+"-tm").textContent=fmt(rnd(tm(l.id)))+" "+st.unit);
+    document.getElementById("legend").innerHTML=u.plates.map((p,i)=>`<span><i class="sw" style="background:var(${COLS[i]})"></i>${p}</span>`).join("")+`<span>· plates per side, ${u.bar} ${st.unit} bar</span>`;
+    document.getElementById("days").innerHTML=DAYS.map(d=>{
+      const plan=W.deload?d.plan.map(p=>[p[0],p[0]==="Warm-up"?5:Math.round(p[1]*0.6),p[2]]):d.plan;
+      const total=plan.reduce((a,p)=>a+p[1],0);
+      return `<article class="day">
+        <div class="day-top">
+          <div class="t"><h3>${d.name}</h3><span class="eyebrow">~${total} min</span></div>
+          <div class="timeline" aria-hidden="true">${plan.map(p=>`<i style="flex:${p[1]};background:var(${p[2]})"></i>`).join("")}</div>
+          <div class="tl-legend">${plan.map(p=>`<span>${p[0]} ${p[1]}′</span>`).join("")}</div>
+        </div>
+        ${d.lifts.map(id=>liftBlock(id,W)).join("")}
+        <div class="acc"><b>${d.name==="Wednesday"?"Rows with the press, then superset":"Superset"}${W.deload?" · 2 rounds only":""}</b><span>${d.acc}</span></div>
+      </article>`;}).join("");
+    document.getElementById("week7").innerHTML=WEEK7.map(x=>{const y=W.deload&&x.dl?Object.assign({},x,x.dl):x;const c=KC[y.k];return `<div class="wd" style="--c:var(${c[0]})"><span class="tag">${x.d} · ${c[1]}</span><h4>${y.t}</h4><span class="mins">${y.m}</span><p>${y.p}</p></div>`;}).join("");
+    const b=+st.bw||92;
+    document.getElementById("protein").textContent=Math.round(b*1.6/5)*5+"–"+Math.round(b*2.0/5)*5+" g";
+  }
+  buildInputs();render();
+})();
+</script>
+</body></html>
